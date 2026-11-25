@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "signalhouse": {
+      "type": "http",
+      "url": "https://mcp.signalhouse.io/mcp",
+      "placement": "server",
+      "auth": {
+        "CLIENT_ID": "signalhouse-grok-bot"
+      }
+    }
+  }
+}
