@@ -1,16 +1,22 @@
-# Signal House for Grok Bot
+# Signal House
 
-Work with your [Signal House](https://signalhouse.io) business texting account from Grok Bot. Ask
-about your phone numbers, 10DLC brands and campaigns, message delivery, and wallet balance. When you
-ask it to, Grok Bot can also send SMS and MMS, buy or release numbers, and register brands and
-campaigns. The plugin's skills tell it to ask you before each of these; [Safety](#safety) explains
-how to make sure it does.
+Work with your [Signal House](https://signalhouse.io) business texting account from Cursor and
+Grok Bot. Ask about your phone numbers, 10DLC brands and campaigns, message delivery, and wallet
+balance. When you ask it to, the agent can also send SMS and MMS, buy or release numbers, and
+register brands and campaigns. The plugin's skills tell it to ask you before each of these;
+[Safety](#safety) explains how to make sure it does.
 
-The plugin connects Grok Bot to Signal House's hosted MCP server, `https://mcp.signalhouse.io/mcp`.
-You sign in with your Signal House account. There is no API key to copy, and nothing runs on your
-computer.
+The plugin connects to Signal House's hosted MCP server, `https://mcp.signalhouse.io/mcp`. You sign
+in with your Signal House account. There is no API key to copy, and nothing runs on your computer.
 
-## Connect
+## Connect in Cursor
+
+1. Install the Signal House plugin from the Cursor Marketplace, or add this repository as a plugin.
+2. When Cursor asks you to sign in, approve access in Signal House.
+3. Check that **Account** is the Signal House account you want to use, then approve. If the
+   approval screen shows an unexpected application name or redirect address, stop.
+
+## Connect in Grok Bot
 
 1. In Grok Bot, open **Connect apps**, find **Signal House**, and connect it. You can also ask your
    Bot: "Connect the Signal House app."
@@ -32,7 +38,7 @@ Look things up. Nothing changes:
 - "Is my appointment-reminders campaign approved? If it was rejected, why?"
 - "What do I pay per MMS?"
 
-Take actions. The skills tell Grok Bot to ask you to approve each one:
+Take actions. The skills tell the agent to ask you to approve each one:
 
 - "Text 15125550142 from 17375550100: 'Your order #1042 shipped today. Reply STOP to opt out.'"
 - "Find three numbers in area code 512 I could buy," then "Buy the first one." Signal House shows a
@@ -53,32 +59,33 @@ Take actions. The skills tell Grok Bot to ask you to approve each one:
 
 ## Safety
 
-- Approve each send, purchase, release, and registration on its own. Grok Bot's Auto Review lets
-  most actions run without asking, so add **Ask first** rules in its approval settings, for example
-  "Ask first before any Signal House action that sends an SMS or MMS, to anyone" and "Ask first
-  before buying or releasing a Signal House phone number." Don't choose **Always allow** for Signal
-  House sends or purchases.
+- Approve each send, purchase, release, and registration on its own. In Cursor, use the tool
+  approval prompt and don't choose **Always allow** for Signal House sends or purchases. In Grok
+  Bot, Auto Review lets most actions run without asking, so add **Ask first** rules in its approval
+  settings, for example "Ask first before any Signal House action that sends an SMS or MMS, to
+  anyone" and "Ask first before buying or releasing a Signal House phone number." Don't choose
+  **Always allow** for Signal House sends or purchases.
 - Don't connect Signal House to a Bot your team shares, or to a Bot connected to Slack. Anyone who
   can talk to that Bot can use the connection.
 - You are responsible for consent. Text only people who agreed to hear from your business. Signal
   House blocks numbers on Do Not Contact lists for every message, and blocks people who replied STOP
   on the campaign they opted out of.
-- Messages and tool results pass through Grok Bot and its AI models. Don't send protected health
+- Messages and tool results pass through the client and its AI models. Don't send protected health
   information unless your agreements allow it.
 
 ## Limitations
 
 - The connection can do what your Signal House user can do, limited to the access listed on the approval screen.
 - Signal House asks you to sign in again every 30 days.
-- Grok Bot can't list message logs, replies, or opt-outs. It can check one message at a time by its ID.
+- The agent can't list message logs, replies, or opt-outs. It can check one message at a time by its ID.
 - Buying, releasing, and deleting work only in your active Signal House group. That starts as the
-  **Account** on the approval screen. If you switch groups in the portal, Grok Bot follows when its
+  **Account** on the approval screen. If you switch groups in the portal, the agent follows when its
   access next renews.
 
 ## Disconnect
 
 Disconnect in the Signal House portal under **Settings → Security → Connected Applications**.
-Disconnecting stops new tokens, but the token Grok Bot already holds keeps working until it expires,
+Disconnecting stops new tokens, but the token the client already holds keeps working until it expires,
 about 12 hours at most today. To cut access at once, reset your Signal House password. That also
 signs you out of the portal everywhere.
 
@@ -86,6 +93,7 @@ signs you out of the portal everywhere.
 
 - Privacy policy: https://signalhouse.io/privacy-policy
 - Terms: https://signalhouse.io/terms-and-conditions
+- Acceptable use: https://signalhouse.io/acceptable-use-policy
 - Docs: https://app2.signalhouse.io/docs/mcp
 - Support: support@signalhouse.io
 

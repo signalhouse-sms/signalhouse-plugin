@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.0
+
+- Enables Cursor (`minClientVersions.cursor` is `3.26.13`, the first stable release that uses only
+  redirect URIs the authorization server actually accepted during OAuth registration). Grok Bot
+  remains available at `grokbot` and `sand` 0.49.0.
+- Documents Cursor install and OAuth sign-in in the README. Authentication is still the hosted MCP
+  server at `https://mcp.signalhouse.io/mcp` with no API key. The bundled MCP config keeps the
+  public OAuth client `signalhouse-grok-bot` so existing Grok Bot sign-in is unchanged.
+- Adds the public acceptable-use policy link next to the privacy policy and terms.
+
 ## 1.0.0
 
 - First release, listed for Grok Bot only (`grokbot` and `sand` 0.49.0, `cursor` never).
