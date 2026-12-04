@@ -41,6 +41,9 @@ Look things up. Nothing changes:
 - "List my numbers and the campaign each one is on."
 - "Is my appointment-reminders campaign approved? If it was rejected, why?"
 - "What do I pay per MMS?"
+- "How did yesterday's texts do? Why did some fail?"
+- "Who opted out this month?" or "Has 15125550142 opted out?"
+- "Show me replies from the last week." You see who replied and when, not what they wrote.
 
 Take actions. The skills tell the agent to ask you to approve each one:
 
@@ -48,27 +51,30 @@ Take actions. The skills tell the agent to ask you to approve each one:
 - "Find three numbers in area code 512 I could buy," then "Buy the first one." Signal House shows a
   price preview first and buys only after you approve it.
 - "My campaign review looks stuck. Nudge it."
+- "Put 17375550100 on my appointment-reminders campaign." Signal House shows a preview first and
+  assigns only after you approve it.
 
 ## What's included
 
-- **MCP server:** 26 tools, 14 that read and 12 that make changes. Buying and releasing numbers and
-  deleting campaigns always return a preview first. The full list is in the
+- **MCP server:** 33 tools, 20 that read and 13 that make changes. Buying, releasing, and assigning
+  numbers and deleting campaigns always return a preview first. The full list is in the
   [Signal House MCP docs](https://app2.signalhouse.io/docs/mcp).
 - **Skills:**
   - `signalhouse` sets the approval rules every Signal House action follows and sends work to the
     right skill.
-  - `signalhouse-messaging` drafts, sends, and tracks SMS and MMS.
-  - `signalhouse-10dlc` handles brand and campaign registration, appeals, and buying and releasing
-    numbers.
+  - `signalhouse-messaging` drafts, sends, and tracks SMS and MMS, and reports on delivery,
+    failures, replies, and opt-outs.
+  - `signalhouse-10dlc` handles brand and campaign registration, appeals, campaign health, and
+    buying, releasing, and assigning numbers.
 
 ## Safety
 
-- Approve each send, purchase, release, and registration on its own. In Cursor, use the tool
-  approval prompt and don't choose **Always allow** for Signal House sends or purchases. In Grok
-  Bot, Auto Review lets most actions run without asking, so add **Ask first** rules in its approval
-  settings, for example "Ask first before any Signal House action that sends an SMS or MMS, to
-  anyone" and "Ask first before buying or releasing a Signal House phone number." Don't choose
-  **Always allow** for Signal House sends or purchases.
+- Approve each send, purchase, release, assignment, and registration on its own. In Cursor, use the
+  tool approval prompt and don't choose **Always allow** for Signal House sends or purchases. In
+  Grok Bot, Auto Review lets most actions run without asking, so add **Ask first** rules in its
+  approval settings, for example "Ask first before any Signal House action that sends an SMS or
+  MMS, to anyone" and "Ask first before buying or releasing a Signal House phone number." Don't
+  choose **Always allow** for Signal House sends or purchases.
 - Don't connect Signal House to a Bot your team shares, or to a Bot connected to Slack. Anyone who
   can talk to that Bot can use the connection.
 - You are responsible for consent. Text only people who agreed to hear from your business. Signal
@@ -81,10 +87,11 @@ Take actions. The skills tell the agent to ask you to approve each one:
 
 - The connection can do what your Signal House user can do, limited to the access listed on the approval screen.
 - Signal House asks you to sign in again every 30 days.
-- The agent can't list message logs, replies, or opt-outs. It can check one message at a time by its ID.
-- Buying, releasing, and deleting work only in your active Signal House group. That starts as the
-  **Account** on the approval screen. If you switch groups in the portal, the agent follows when its
-  access next renews.
+- The agent can list messages, replies, failures, and opt-outs, but it never sees what a message
+  says: it gets delivery details only (time, numbers, status, and errors).
+- Buying, releasing, assigning, and deleting work only in your active Signal House group. That
+  starts as the **Account** on the approval screen. If you switch groups in the portal, the agent
+  follows when its access next renews.
 
 ## Disconnect
 
