@@ -69,12 +69,12 @@ Take actions. The skills tell the agent to ask you to approve each one:
 
 ## Safety
 
-- Approve each send, purchase, release, assignment, and registration on its own. In Cursor, use the tool
-  approval prompt and don't choose **Always allow** for Signal House sends or purchases. In Grok
-  Bot, Auto Review lets most actions run without asking, so add **Ask first** rules in its approval
-  settings, for example "Ask first before any Signal House action that sends an SMS or MMS, to
-  anyone" and "Ask first before buying or releasing a Signal House phone number." Don't choose
-  **Always allow** for Signal House sends or purchases.
+- Approve each send, purchase, release, assignment, and registration on its own. In Cursor, use the
+  tool approval prompt and don't choose **Always allow** for Signal House sends or purchases. In
+  Grok Bot, Auto Review lets most actions run without asking, so add **Ask first** rules in its
+  approval settings, for example "Ask first before any Signal House action that sends an SMS or
+  MMS, to anyone" and "Ask first before buying or releasing a Signal House phone number." Don't
+  choose **Always allow** for Signal House sends or purchases.
 - Don't connect Signal House to a Bot your team shares, or to a Bot connected to Slack. Anyone who
   can talk to that Bot can use the connection.
 - You are responsible for consent. Text only people who agreed to hear from your business. Signal
@@ -89,9 +89,9 @@ Take actions. The skills tell the agent to ask you to approve each one:
 - Signal House asks you to sign in again every 30 days.
 - The agent can list messages, replies, failures, and opt-outs, but it never sees what a message
   says: it gets delivery details only (time, numbers, status, and errors).
-- Buying, releasing, assigning, and deleting work only in your active Signal House group. That starts as the
-  **Account** on the approval screen. If you switch groups in the portal, the agent follows when its
-  access next renews.
+- Buying, releasing, assigning, and deleting work only in your active Signal House group. That
+  starts as the **Account** on the approval screen. If you switch groups in the portal, the agent
+  follows when its access next renews.
 
 ## Disconnect
 
