@@ -1,5 +1,9 @@
 # Signal House
 
+> **Staging branch, for Signal House internal testing only.** This branch connects to
+> `https://mcpstaging.signalhouse.io/mcp` and staging accounts, not the production server named
+> below. Install the released plugin from `main`.
+
 Work with your [Signal House](https://signalhouse.io) business texting account from Cursor and
 Grok Bot. Ask about your phone numbers, 10DLC brands and campaigns, message delivery, and wallet
 balance. When you ask it to, the agent can also send SMS and MMS, buy or release numbers, and
