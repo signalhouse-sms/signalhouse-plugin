@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Adds the message, analytics, failure, opt-out, and campaign health tools to the skills:
+  `list_messages`, `get_message_analytics`, `get_failure_breakdown`, `list_opt_outs`,
+  `check_opt_out`, and `get_campaign_health` (reads), and `assign_number_to_campaign` (a write that
+  returns a preview and a `confirmToken` first). The README counts 33 tools.
+- `list_messages` returns delivery details only, never message text; the messaging skill says so.
+
 ## 1.1.0
 
 - Enables Cursor (`minClientVersions.cursor` is `3.26.13`, the first stable release that uses only
