@@ -1,10 +1,12 @@
-# Signal House for Grok Bot
+# Signal House for Grok Bot and Cursor
 
 Work with your [Signal House](https://signalhouse.io) business texting account from Grok Bot. Ask
 about your phone numbers, 10DLC brands and campaigns, message delivery, and wallet balance. When you
 ask it to, Grok Bot can also send SMS and MMS, buy or release numbers, and register brands and
 campaigns. The plugin's skills tell it to ask you before each of these; [Safety](#safety) explains
 how to make sure it does.
+
+Using Cursor? Install from the Cursor Marketplace: open Settings → Plugins, search "Signal House" and click Install, or type `/add-plugin signal-house` in the chat. Cursor maintains the Marketplace build at github.com/cursor/plugins (third_party/signal-house). It connects to the same hosted server and tools. This repository is the Grok Bot build.
 
 The plugin connects Grok Bot to Signal House's hosted MCP server, `https://mcp.signalhouse.io/mcp`.
 You sign in with your Signal House account. There is no API key to copy, and nothing runs on your
